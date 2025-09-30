@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoint
+.ipynb_checkpoints/
+
+# SQLite veritabanı dosyası (opsiyonel, eğer herkese göndermek istemiyorsan)
+store.db
+store.db-journal
+
+# MacOS ve Windows sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# Sanal ortam (opsiyonel)
+venv/
+.env/
